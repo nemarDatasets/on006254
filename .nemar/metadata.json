@@ -1,60 +1,27 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "dataset_id": "on006254",
+  "source": "openneuro",
+  "source_id": "ds006254",
   "title": "IEEG CCEP Recording",
-  "license": "CC0",
-  "dataset_type": "raw",
   "authors": {
     "Benjamin Cox MD": {}
   },
+  "license": "CC0",
+  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds006254.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on006254",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on006254",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "IsIdenticalTo"
     }
   ],
-  "resource_type_general": "Dataset",
-  "modalities": [
+  "pipeline_stage": "seeded",
+  "bids_version": "1.8.0",
+  "recording_modality": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
-  "sizes": [
-    "150 GB (34 files)"
-  ],
-  "formats": [
-    ".edf",
-    ".json",
-    ".md",
-    ".tsv"
-  ],
-  "description": "This dataset contains intracranial EEG (iEEG) recordings acquired during cortico-cortical evoked potential (CCEP) mapping. It is organized according to the BIDS standard and shared as raw data via OpenNeuro. CCEP recordings are used to probe effective connectivity between cortical regions.",
-  "keywords": [
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "cortico-cortical evoked potentials"
-    },
-    {
-      "term": "CCEP"
-    },
-    {
-      "term": "effective connectivity"
-    }
-  ],
-  "source_hash": "3f9bd48749c0d89f9bfab2533c6d31631b872e7f5b2a63e6341b9d05c6aa7bf2"
+  "datatypes": [
+    "ieeg"
+  ]
 }
