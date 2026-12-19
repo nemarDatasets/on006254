@@ -2,44 +2,12 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "IEEG CCEP Recording",
+  "description": "Intracranial EEG (iEEG) recordings acquired during cortico-cortical evoked potential (CCEP) stimulation, organized in BIDS format. The dataset is a NEMAR mirror of OpenNeuro ds006254 and supports investigation of effective connectivity from direct electrical stimulation.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
     "Benjamin Cox MD": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.18112/openneuro.ds006254.v1.0.0",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on006254",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on006254",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "resource_type_specific": "iEEG Dataset",
-  "sizes": [
-    "150 GB (34 files)"
-  ],
-  "formats": [
-    ".edf",
-    ".json",
-    ".md",
-    ".tsv",
-    ".yml"
-  ],
-  "description": "Intracranial EEG (iEEG) recordings acquired during cortico-cortical evoked potential (CCEP) stimulation, shared in BIDS format. The dataset is hosted on OpenNeuro and mirrored on NEMAR. CCEP paradigms are used to probe effective connectivity between cortical regions.",
   "keywords": [
     {
       "term": "iEEG"
@@ -59,5 +27,37 @@
       "term": "effective connectivity"
     }
   ],
-  "source_hash": "3f9bd48749c0d89f9bfab2533c6d31631b872e7f5b2a63e6341b9d05c6aa7bf2"
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds006254.v1.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on006254",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on006254",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "150 GB (34 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "59d21c7bebcc332f808501b572a57663c54e1cd2924484d9a848b61341c38ffd"
 }
